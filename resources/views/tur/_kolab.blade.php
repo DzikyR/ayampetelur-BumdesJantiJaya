@@ -1,0 +1,2 @@
+@php($t = $tinggi ?? 48)
+<div class="kolab">@if($s['logo_tsu'])<img src="{{ asset('uploads/foto/'.$s['logo_tsu']) }}" alt="{{ $s['kampus_nama'] }}" height="{{ $t }}" style="height:{{ $t }}px;width:auto">@else<span class="bd">{{ $s['kampus_nama'] }}</span>@endif<span>×</span>@if($s['logo_bumdes'])<img src="{{ asset('uploads/foto/'.$s['logo_bumdes']) }}" alt="{{ $s['bumdes_nama'] }}" height="{{ $t }}" style="height:{{ $t }}px;width:auto">@else<span class="bd">{{ $s['bumdes_nama'] }}</span>@endif</div>
