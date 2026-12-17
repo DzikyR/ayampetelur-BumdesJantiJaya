@@ -1,1 +1,46 @@
-
+name: Pratinjau GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: gd, sqlite3, pdo_sqlite
+      - name: Siapkan Laravel
+        run: |
+          composer install --no-dev --prefer-dist --no-interaction
+          cp .env.example .env
+          php artisan key:generate
+          touch database/database.sqlite
+          sed -i 's/^DB_CONNECTION=.*/DB_CONNECTION=sqlite/' .env
+          php artisan migrate --seed --force
+          php artisan storage:link
+      - name: Jalankan & ekspor halaman
+        run: |
+          php artisan serve --port=8000 &
+          sleep 5
+          mkdir -p _site && cd _site
+          wget -r -l 3 -E -k -p -nH --no-parent --reject-regex '/admin' http://127.0.0.1:8000/ http://127.0.0.1:8000/data || true
+          touch .nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
