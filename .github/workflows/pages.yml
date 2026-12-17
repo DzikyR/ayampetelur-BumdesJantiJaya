@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - id: pages
+        uses: actions/configure-pages@v5
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.3'
@@ -22,9 +24,13 @@ jobs:
           cp .env.example .env
           php artisan key:generate
           touch database/database.sqlite
-          sed -i 's/^DB_CONNECTION=.*/DB_CONNECTION=sqlite/' .env
-          php artisan migrate --seed --force
-          php artisan storage:link
+          # SQLite dengan path mutlak, agar migrate & serve memakai file yang sama
+          sed -i "s|^DB_CONNECTION=.*|DB_CONNECTION=sqlite|; s|^DB_DATABASE=.*|DB_DATABASE=$PWD/database/database.sqlite|" .env
+          # QR code & tautan Bagikan memakai alamat GitHub Pages, bukan 127.0.0.1
+          echo "TUR_URL_PUBLIK=${{ steps.pages.outputs.base_url }}" >> .env
+          php artisan migrate --force
+          # konten dari laptop (logo, kontak, isi tur, foto) hasil: php artisan tur:ekspor-konten
+          php artisan tur:impor-konten
       - name: Jalankan & ekspor halaman
         run: |
           php artisan serve --port=8000 &

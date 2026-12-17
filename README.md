@@ -43,6 +43,19 @@ php artisan config:cache && php artisan route:cache && php artisan view:cache
 - Wajib **HTTPS** (Service Worker hanya berjalan di HTTPS).
 - Jika alamat final berbeda dari `jantijaya.tsu.ac.id`, ubah `APP_URL` dan buat ulang QR leaflet.
 
+## Pratinjau statis (GitHub Pages)
+
+Workflow `.github/workflows/pages.yml` membangun salinan statis halaman tur di https://dzikyr.github.io/ayampetelur-BumdesJantiJaya/ setiap kali ada push ke `main`. Isinya diambil dari **`database/konten.json`**, bukan dari database laptop. Setelah mengubah isi lewat admin di laptop (logo, kontak, isi tur, FAQ, foto):
+
+```bash
+php artisan tur:ekspor-konten        # tulis ulang database/konten.json (tanpa akun & sesi)
+git add database/konten.json public/uploads/foto
+git commit -m "Perbarui konten pratinjau"
+git push
+```
+
+Pratinjau ini hanya untuk melihat tampilan: panel admin, unggah foto, dan mode offline tidak berjalan di GitHub Pages.
+
 ## Panduan singkat pengelola
 
 1. Masuk di `/admin/masuk`.

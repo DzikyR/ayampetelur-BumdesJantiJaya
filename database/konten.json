@@ -1,0 +1,565 @@
+{
+    "pengaturan": [
+        {
+            "kunci": "favicon",
+            "nilai": "favicon-lvpjic.webp",
+            "created_at": "2026-12-17 15:00:17",
+            "updated_at": "2026-12-17 15:00:17"
+        },
+        {
+            "kunci": "logo_bumdes",
+            "nilai": "logo_bumdes-lkhh4x.webp",
+            "created_at": "2026-12-17 15:00:17",
+            "updated_at": "2026-12-17 15:00:17"
+        },
+        {
+            "kunci": "logo_tsu",
+            "nilai": "logo_tsu-zqwphc.webp",
+            "created_at": "2026-12-17 15:00:17",
+            "updated_at": "2026-12-17 15:00:17"
+        }
+    ],
+    "kandang": [
+        {
+            "id": 1,
+            "nama": "Kandang 1",
+            "populasi": 1000,
+            "status": "",
+            "kolam": "Kolam 1",
+            "catatan": null,
+            "urutan": 1,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 2,
+            "nama": "Kandang 2",
+            "populasi": 1400,
+            "status": "",
+            "kolam": "Kolam 2",
+            "catatan": null,
+            "urutan": 2,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 3,
+            "nama": "Kandang 3",
+            "populasi": 1600,
+            "status": "",
+            "kolam": "Kolam 2",
+            "catatan": null,
+            "urutan": 3,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        }
+    ],
+    "tahapan": [
+        {
+            "id": 1,
+            "grup": "perjalanan",
+            "judul": "Pullet datang",
+            "label": "Umur {umur_datang}",
+            "isi": "Ayam dara (pullet) dibeli dari pembibit dalam keadaan sehat dan sudah divaksin dasar. Peternak tidak perlu merawat anak ayam (DOC) yang rawan mati.",
+            "urutan": 1,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 2,
+            "grup": "perjalanan",
+            "judul": "Adaptasi kandang",
+            "label": "Minggu awal",
+            "isi": "Ayam dibiasakan dengan kandang baterai, tempat pakan, dan air minum. Pada masa ini ayam mudah stres, karena itu pengunjung diminta tidak berisik.",
+            "urutan": 2,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 3,
+            "grup": "perjalanan",
+            "judul": "Mulai bertelur",
+            "label": "Umumnya ±18–20 minggu",
+            "isi": "Ayam mulai bertelur. Telur pertama biasanya masih kecil, lalu ukurannya bertambah dari minggu ke minggu.",
+            "urutan": 3,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 4,
+            "grup": "perjalanan",
+            "judul": "Puncak produksi",
+            "label": "Umumnya ±6–8 bulan",
+            "isi": "Ayam sehat bertelur hampir setiap hari. Pada masa ini pakan, air, dan kebersihan kandang harus dijaga paling ketat.",
+            "urutan": 4,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 5,
+            "grup": "perjalanan",
+            "judul": "Afkir",
+            "label": "Akhir masa produksi",
+            "isi": "Ketika produksi telur menurun dan tidak lagi menutup biaya pakan, ayam dijual sebagai ayam afkir (ayam pedaging tua). Kandang dibersihkan lalu diisi pullet baru.",
+            "urutan": 5,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 6,
+            "grup": "pakan",
+            "judul": "Jagung",
+            "label": "Sumber energi",
+            "isi": "Jagung giling adalah bahan terbanyak dalam pakan. Jagung memberi energi dan membantu warna kuning telur.",
+            "urutan": 1,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 7,
+            "grup": "pakan",
+            "judul": "Konsentrat",
+            "label": "Protein, vitamin, mineral",
+            "isi": "Pakan pabrikan berprotein tinggi yang dicampur dengan bahan lokal. Protein dan kalsium penting agar telur banyak dan kerabangnya kuat.",
+            "urutan": 2,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 8,
+            "grup": "pakan",
+            "judul": "Katul (bekatul)",
+            "label": "Energi & serat",
+            "isi": "Hasil samping penggilingan padi yang mudah didapat di desa. Katul membantu menekan biaya pakan.",
+            "urutan": 3,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 9,
+            "grup": "pakan",
+            "judul": "Air minum bersih",
+            "label": "Selalu tersedia",
+            "isi": "Ayam petelur minum lebih banyak daripada makan. Kekurangan air langsung menurunkan produksi telur.",
+            "urutan": 4,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 10,
+            "grup": "kandang",
+            "judul": "Satu sangkar, sedikit ayam",
+            "label": "Kandang baterai",
+            "isi": "Ayam dipelihara di sangkar kawat bertingkat. Lantai sangkar dibuat miring sehingga telur menggelinding ke depan dan mudah diambil dalam keadaan bersih.",
+            "urutan": 1,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 11,
+            "grup": "kandang",
+            "judul": "Dibangun di atas kolam",
+            "label": "Kandang panggung",
+            "isi": "Kandang berdiri di atas tiang. Udara mengalir dari bawah sehingga kandang lebih sejuk, dan kotoran jatuh langsung ke kolam tanpa menumpuk.",
+            "urutan": 2,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 12,
+            "grup": "kandang",
+            "judul": "Mencegah penyakit masuk",
+            "label": "Biosekuriti",
+            "isi": "Akses kandang dibatasi hanya untuk karyawan. Kendaraan, tamu, dan barang dari luar dijauhkan dari kandang karena bisa membawa bibit penyakit.",
+            "urutan": 3,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 13,
+            "grup": "kandang",
+            "judul": "Vaksin dan kebersihan",
+            "label": "Kesehatan",
+            "isi": "Umumnya ayam petelur mendapat vaksinasi ulang sesuai program, serta tempat pakan dan minum dibersihkan rutin. Ayam yang sakit segera dipisahkan.",
+            "urutan": 4,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 14,
+            "grup": "kolam",
+            "judul": "Ayam makan dan bertelur",
+            "label": "Alur",
+            "isi": "Ayam di kandang baterai makan pakan racikan setiap hari. Sebagian pakan tercecer ke bawah.",
+            "urutan": 1,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 15,
+            "grup": "kolam",
+            "judul": "Sisa pakan dan kotoran jatuh ke kolam",
+            "label": "Alur",
+            "isi": "Lantai kandang berlubang, sehingga sisa pakan dan kotoran ayam jatuh langsung ke air.",
+            "urutan": 2,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 16,
+            "grup": "kolam",
+            "judul": "Menjadi pakan alami",
+            "label": "Alur",
+            "isi": "Sisa pakan dimakan langsung oleh ikan. Kotoran menyuburkan air sehingga tumbuh plankton yang juga menjadi makanan ikan.",
+            "urutan": 3,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 17,
+            "grup": "kolam",
+            "judul": "Patin tumbuh, lalu dipanen",
+            "label": "Alur",
+            "isi": "Ikan patin dipilih karena tahan terhadap air yang keruh dan kaya bahan organik. Hasilnya, satu lahan menghasilkan telur dan ikan.",
+            "urutan": 4,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 18,
+            "grup": "kolam",
+            "judul": "Hemat biaya dan lahan",
+            "label": "Manfaat",
+            "isi": "Kebutuhan pakan ikan berkurang, lahan dipakai dua kali, dan kotoran ayam tidak menumpuk sehingga bau dan lalat lebih sedikit.",
+            "urutan": 5,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 19,
+            "grup": "kolam",
+            "judul": "Kualitas air harus dijaga",
+            "label": "Tantangan",
+            "isi": "Jika kotoran terlalu banyak, kadar amonia naik dan oksigen di air turun. Karena itu jumlah ikan perlu disesuaikan dan air diganti atau dialirkan secara berkala.",
+            "urutan": 6,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 20,
+            "grup": "pasar",
+            "judul": "Panen telur",
+            "label": "Setiap hari",
+            "isi": "Telur diambil dari depan sangkar, dikumpulkan di rak atau ember, lalu dibawa ke ruang penyimpanan.",
+            "urutan": 1,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 21,
+            "grup": "pasar",
+            "judul": "Sortir",
+            "label": "",
+            "isi": "Telur dipisahkan antara yang utuh, retak, dan kotor. Telur kotor dibersihkan dengan lap kering, bukan dicuci, agar pori kerabang tidak terbuka.",
+            "urutan": 2,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 22,
+            "grup": "pasar",
+            "judul": "Timbang dan kemas",
+            "label": "1 kg ≈ {butir_per_kg} butir",
+            "isi": "Telur ditimbang dan dijual per kilogram, ditata di rak telur (tray) agar tidak pecah.",
+            "urutan": 3,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 23,
+            "grup": "pasar",
+            "judul": "Dipasarkan",
+            "label": "",
+            "isi": "Telur dijual kepada pembeli dan pedagang. Ayam afkir dan ikan patin hasil panen kolam menjadi sumber pendapatan tambahan.",
+            "urutan": 4,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 24,
+            "grup": "istilah",
+            "judul": "Pullet",
+            "label": "",
+            "isi": "Ayam dara, yaitu ayam betina muda yang belum bertelur.",
+            "urutan": 1,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 25,
+            "grup": "istilah",
+            "judul": "Layer",
+            "label": "",
+            "isi": "Sebutan untuk ayam petelur, ayam ras yang dipelihara khusus untuk diambil telurnya.",
+            "urutan": 2,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 26,
+            "grup": "istilah",
+            "judul": "Kandang baterai",
+            "label": "",
+            "isi": "Sangkar kawat bertingkat berisi satu sampai beberapa ekor ayam per petak.",
+            "urutan": 3,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 27,
+            "grup": "istilah",
+            "judul": "Afkir",
+            "label": "",
+            "isi": "Ayam yang sudah tidak produktif dan dijual sebagai ayam potong.",
+            "urutan": 4,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 28,
+            "grup": "istilah",
+            "judul": "Biosekuriti",
+            "label": "",
+            "isi": "Semua upaya mencegah bibit penyakit masuk dan menyebar di peternakan.",
+            "urutan": 5,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 29,
+            "grup": "istilah",
+            "judul": "HDP (hen-day production)",
+            "label": "",
+            "isi": "Persentase ayam yang bertelur dalam satu hari. Contoh: 900 butir dari 1.000 ayam berarti HDP 90%.",
+            "urutan": 6,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 30,
+            "grup": "istilah",
+            "judul": "Kerabang",
+            "label": "",
+            "isi": "Kulit telur. Kuat atau rapuhnya dipengaruhi kalsium dalam pakan dan umur ayam.",
+            "urutan": 7,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        }
+    ],
+    "faq": [
+        {
+            "id": 1,
+            "kategori": "umum",
+            "pertanyaan": "Berapa jumlah ayam di sini?",
+            "jawaban": "Saat ini ada {total_ayam} ekor ayam petelur di {jumlah_kandang} kandang.",
+            "aktif": 1,
+            "urutan": 1,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 2,
+            "kategori": "umum",
+            "pertanyaan": "Berapa banyak telur yang dihasilkan setiap hari?",
+            "jawaban": "Sekitar {produksi_kg} kg per hari, atau kira-kira {butir_harian} butir. Satu kilogram berisi {butir_per_kg} butir.",
+            "aktif": 1,
+            "urutan": 2,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 3,
+            "kategori": "umum",
+            "pertanyaan": "Mengapa kandang dibangun di atas kolam?",
+            "jawaban": "Agar sisa pakan dan kotoran ayam langsung menjadi makanan ikan patin di bawahnya. Lahan terpakai dua kali, biaya pakan ikan lebih hemat, dan kotoran tidak menumpuk.",
+            "aktif": 1,
+            "urutan": 3,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 4,
+            "kategori": "umum",
+            "pertanyaan": "Apakah telur ini bisa menetas?",
+            "jawaban": "Tidak. Di kandang ini tidak ada ayam jantan, sehingga telurnya tidak dibuahi. Telur seperti ini disebut telur konsumsi.",
+            "aktif": 1,
+            "urutan": 4,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 5,
+            "kategori": "umum",
+            "pertanyaan": "Mengapa kulit telurnya berwarna coklat?",
+            "jawaban": "Warna kerabang ditentukan oleh jenis (genetik) ayamnya, bukan oleh kualitas atau gizi telur. Telur coklat dan putih sama bergizinya.",
+            "aktif": 1,
+            "urutan": 5,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 6,
+            "kategori": "umum",
+            "pertanyaan": "Bisakah saya membeli telur di sini?",
+            "jawaban": "Silakan tanyakan kepada pengelola atau narahubung di bagian Kontak.",
+            "aktif": 1,
+            "urutan": 6,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 7,
+            "kategori": "teknis",
+            "pertanyaan": "Umur berapa ayam datang ke kandang?",
+            "jawaban": "Ayam datang sebagai pullet berumur {umur_datang}, lalu umumnya mulai bertelur sekitar umur 18–20 minggu.",
+            "aktif": 1,
+            "urutan": 7,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 8,
+            "kategori": "teknis",
+            "pertanyaan": "Apa saja bahan pakannya?",
+            "jawaban": "Pakan diracik dari {pakan_racikan}. Jagung menjadi sumber energi, konsentrat menyumbang protein, vitamin, dan mineral, sedangkan katul membantu menekan biaya.",
+            "aktif": 1,
+            "urutan": 8,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 9,
+            "kategori": "teknis",
+            "pertanyaan": "Apakah ikan tidak sakit karena kotoran ayam?",
+            "jawaban": "Patin termasuk ikan yang tahan terhadap air kaya bahan organik. Meski begitu, kualitas air tetap harus dijaga dengan mengatur jumlah ikan dan mengganti atau mengalirkan air secara berkala.",
+            "aktif": 1,
+            "urutan": 9,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 10,
+            "kategori": "teknis",
+            "pertanyaan": "Kapan ayam diafkir?",
+            "jawaban": "Ayam diafkir {umur_afkir}, lalu dijual sebagai ayam potong dan kandang diisi pullet baru.",
+            "aktif": 1,
+            "urutan": 10,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 11,
+            "kategori": "kunjungan",
+            "pertanyaan": "Bolehkah pengunjung masuk ke dalam kandang?",
+            "jawaban": "Tidak. Selain karyawan dilarang masuk kandang demi biosekuriti, yaitu mencegah penyakit terbawa dari luar. Silakan mengamati dari jalur pengunjung.",
+            "aktif": 1,
+            "urutan": 11,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 12,
+            "kategori": "kunjungan",
+            "pertanyaan": "Bolehkah memotret?",
+            "jawaban": "Boleh, tetapi matikan lampu kilat (flash) agar ayam tidak kaget dan stres.",
+            "aktif": 1,
+            "urutan": 12,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 13,
+            "kategori": "kunjungan",
+            "pertanyaan": "Saya dari kampus atau instansi dan butuh data. Ke mana?",
+            "jawaban": "Buka halaman Data untuk akademisi dan instansi (tautan di bagian Kontak), lalu hubungi pengelola untuk data yang lebih rinci.",
+            "aktif": 1,
+            "urutan": 13,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        }
+    ],
+    "foto": [
+        {
+            "id": 1,
+            "bagian": "kolam",
+            "file": "ozzi2jkaiblj",
+            "keterangan": "Kandang panggung berdiri di atas kolam ikan patin.",
+            "lebar": 800,
+            "tinggi": 601,
+            "ukuran_kb": 45,
+            "urutan": 1,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 2,
+            "bagian": "kolam",
+            "file": "0tngqmxgrffz",
+            "keterangan": "Tiang-tiang kandang tertanam di dalam kolam.",
+            "lebar": 800,
+            "tinggi": 601,
+            "ukuran_kb": 46,
+            "urutan": 2,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 3,
+            "bagian": "sekilas",
+            "file": "vbasgbiaeu1j",
+            "keterangan": "Lorong kandang baterai dengan sangkar bertingkat di kiri dan kanan.",
+            "lebar": 800,
+            "tinggi": 601,
+            "ukuran_kb": 79,
+            "urutan": 3,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 4,
+            "bagian": "kandang",
+            "file": "zerrjveg8tid",
+            "keterangan": "Papan nama Kandang 1 dan tanda larangan masuk selain karyawan.",
+            "lebar": 800,
+            "tinggi": 601,
+            "ukuran_kb": 73,
+            "urutan": 4,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 5,
+            "bagian": "kandang",
+            "file": "n32erxtgzuwj",
+            "keterangan": "Ayam di sangkar baterai. Telur menggelinding ke depan sangkar.",
+            "lebar": 800,
+            "tinggi": 601,
+            "ukuran_kb": 77,
+            "urutan": 5,
+            "created_at": "2026-12-17 14:03:47",
+            "updated_at": "2026-12-17 14:03:47"
+        },
+        {
+            "id": 6,
+            "bagian": "pakan",
+            "file": "yajiwllkwzan",
+            "keterangan": "Tempat pakan memanjang di depan sangkar.",
+            "lebar": 800,
+            "tinggi": 601,
+            "ukuran_kb": 76,
+            "urutan": 6,
+            "created_at": "2026-12-17 14:03:48",
+            "updated_at": "2026-12-17 14:03:48"
+        }
+    ]
+}

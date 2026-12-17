@@ -116,7 +116,7 @@ $t = fn ($g) => $tahap[$g] ?? collect();
 @if($s['alamat_lengkap'])<p class="info"><b>Alamat:</b><br>{!! nl2br(e($s['alamat_lengkap'])) !!}</p>@endif
 @if($s['tampil_data'] === '1')<a class="k" href="{{ url('/data') }}">📊 Data untuk akademisi &amp; instansi</a>@endif
 @include('tur._sosial')
-@php($tautan = url('/'))
+@php($tautan = rtrim(config('tur.url_publik') ?: url('/'), '/'))
 <button class="k" type="button" id="bagi" aria-haspopup="dialog">🔗 Bagikan halaman ini</button>
 <dialog id="bagikan" class="bagi" aria-labelledby="bagi-j" data-url="{{ $tautan }}" data-teks="{{ $s['teks_bagikan'] }}">
 <div class="bagi-kepala"><h3 id="bagi-j">Bagikan tur ini</h3><button type="button" class="tutup" data-tutup aria-label="Tutup">×</button></div>

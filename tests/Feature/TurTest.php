@@ -42,6 +42,23 @@ class TurTest extends TestCase
             ->assertSee('https://wa.me/?text='.rawurlencode('Tur mandiri peternakan ayam petelur, hasil kolaborasi Tiga Serangkai University × BUMDes Janti Jaya.'."\n".url('/')), false);
     }
 
+    public function test_ekspor_impor_konten_tanpa_akun(): void
+    {
+        $file = 'storage/framework/testing/konten-uji.json';
+        \App\Models\Pengaturan::simpan('jam_kunjungan', 'Senin–Sabtu 08.00');
+        User::factory()->create(['email' => 'rahasia@contoh.test']);
+        $this->artisan('tur:ekspor-konten', ['file' => $file])->assertSuccessful();
+        $this->assertStringNotContainsString('rahasia@contoh.test', file_get_contents(base_path($file)));
+
+        \App\Models\Pengaturan::simpan('jam_kunjungan', 'Diubah');
+        Kandang::query()->delete();
+        $this->artisan('tur:impor-konten', ['file' => $file])->assertSuccessful();
+        $this->assertSame('Senin–Sabtu 08.00', \App\Models\Pengaturan::semua()['jam_kunjungan']);
+        $this->assertSame(3, Kandang::count());
+        $this->get('/')->assertSee('Senin–Sabtu 08.00');
+        @unlink(base_path($file));
+    }
+
     public function test_halaman_data_dan_json(): void
     {
         $this->get('/data')->assertOk()->assertSee('Hen-day production')->assertSee('Belum bisa dihitung');

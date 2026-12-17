@@ -7,6 +7,10 @@
 */
 
 return [
+    // Alamat yang dipakai QR code & tautan "Bagikan". Kosong = alamat situs yang sedang dibuka.
+    // Isi bila halaman dibuat di alamat lain lalu disajikan di alamat publik (mis. pratinjau GitHub Pages).
+    'url_publik' => env('TUR_URL_PUBLIK'),
+
     'grup' => [
         'Identitas' => [
             'bumdes_nama' => ['label' => 'Nama BUMDes', 'tipe' => 'teks', 'awal' => 'BUMDes Janti Jaya'],
