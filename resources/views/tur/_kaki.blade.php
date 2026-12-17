@@ -15,6 +15,6 @@ navigator.share(o).catch(function(e){if(e&&e.name!=='AbortError')sl.onclick()})}
 q('#unduhqr').onclick=function(){var s=dl.querySelector('svg'),im=new Image();im.onload=function(){var c=d.createElement('canvas'),n=1024;c.width=c.height=n;var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,n,n);x.imageSmoothingEnabled=false;x.drawImage(im,0,0,n,n);
 c.toBlob(function(b){var a=d.createElement('a');a.href=URL.createObjectURL(b);a.download='qr-tur-ayam-petelur.png';d.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000)})};
 im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(s))}}
-if('serviceWorker'in navigator)addEventListener('load',function(){navigator.serviceWorker.register('{{ url('sw.js') }}').then(function(){if(navigator.serviceWorker.controller)q('#off').style.display='block'})});
+if('serviceWorker'in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').then(function(){if(navigator.serviceWorker.controller)q('#off').style.display='block'}).catch(function(){})});
 })();
 </script></body></html>
